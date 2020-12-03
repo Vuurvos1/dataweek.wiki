@@ -6,4 +6,4 @@
 
 ## Rowin
 
-- [Proces](https://github.com/Vuurvos1/dataweek/wiki/rowinProces)
+- [Proces](https://github.com/Vuurvos1/dataweek/wiki/Rowin-Proces)
