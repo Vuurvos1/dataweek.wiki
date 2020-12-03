@@ -24,6 +24,8 @@ So when we met at school everyone had their data available for the developers to
 
 ![dataset](https://raw.githubusercontent.com/wiki/Vuurvos1/dataweek/img/dataset-day.png)
 
+dataset from the morning
+
 
 
 ### Going back home
@@ -31,6 +33,8 @@ So when we met at school everyone had their data available for the developers to
 To get more data we decided to write down the data from the way back home we discovered that the data changed from the day and night so we made another JSON file with this data called: night data.
 
 ![dataset](https://raw.githubusercontent.com/wiki/Vuurvos1/dataweek/img/dataset-night.png)
+
+Dataset for night
 
 
 ### Making the visualization
@@ -40,6 +44,17 @@ Sam and I were making a beginning at the visualization that we wanted from the d
 
 ![website-day](https://raw.githubusercontent.com/wiki/Vuurvos1/dataweek/img/website-day.png)
 
+website in day mode
+
 ![website-night](https://raw.githubusercontent.com/wiki/Vuurvos1/dataweek/img/website-night.png)
 
+website in night mode
+
+![hover](https://raw.githubusercontent.com/wiki/Vuurvos1/dataweek/img/hoverstate.png)
+
+Hover state
+
+![zoom](https://raw.githubusercontent.com/wiki/Vuurvos1/dataweek/img/zoomstate.png)
+
+Zoom state
 
