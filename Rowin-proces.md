@@ -50,4 +50,11 @@ website in day mode
 
 website in night mode
 
+![hover](https://raw.githubusercontent.com/wiki/Vuurvos1/dataweek/img/hoverstate.png)
+
+Hover state
+
+![zoom](https://raw.githubusercontent.com/wiki/Vuurvos1/dataweek/img/zoomstate.png)
+
+Zoom state
 
