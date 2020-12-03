@@ -44,6 +44,10 @@ Sam and I were making a beginning at the visualization that we wanted from the d
 
 ![website-day](https://raw.githubusercontent.com/wiki/Vuurvos1/dataweek/img/website-day.png)
 
+website in day mode
+
 ![website-night](https://raw.githubusercontent.com/wiki/Vuurvos1/dataweek/img/website-night.png)
+
+website in night mode
 
 
