@@ -1,0 +1,15 @@
+### Getting to know each other
+
+So when we tried to make teams, Sam and I knew each other from the first year and we were searching for a visual student that could help us with this project and a few minutes later Jeffrey asked us if he could join us and we agreed to form a team. After we decided that we agreed to make a call on our team's channel.
+
+After we called each other we made a plan to figure out what our theme would be, we decided to stick with the colors of Amsterdam, but after we had a call for feedback, the teacher did not really understand us why we went for our theme, and he decided to go for another theme that is pretty easy to go with so we changed the theme to public transport.
+
+### Teamwork
+
+So after we managed to get a theme we then decided to meet each other at school, while we were traveling the idea was to write down the data that we needed.
+
+- Tijd op station
+- Locatie stations (ook tussen stations)
+- Mensen in de trein
+
+So when we met at school everyone had their data available for the developers to make it into a JSON file, while I was formating the data into a JSON file, Sam & Jeffrey made decisions about the design that we wanted.
