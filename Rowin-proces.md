@@ -26,6 +26,8 @@ So when we met at school everyone had their data available for the developers to
 
 dataset from the morning
 
+[Click here for the full dataset](https://github.com/Vuurvos1/dataweek/blob/main/public/dataNight.json)
+
 
 
 ### Going back home
@@ -35,6 +37,8 @@ To get more data we decided to write down the data from the way back home we dis
 ![dataset](https://raw.githubusercontent.com/wiki/Vuurvos1/dataweek/img/dataset-night.png)
 
 Dataset for night
+
+[Click here for the full dataset](https://github.com/Vuurvos1/dataweek/blob/main/public/dataNight.json)
 
 
 ### Making the visualization
